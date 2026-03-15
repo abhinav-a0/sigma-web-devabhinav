@@ -1,0 +1,27 @@
+*.mp3
+node_modules
+# executables
+*.exe
+
+# system files
+.DS_Store
+Thumbs.db
+
+# node modules (if later used)
+node_modules/
+
+# logs
+*.log
+
+# environment files
+.env
+
+# vscode settings
+.vscode/
+
+# zip files
+*.zip
+
+# videos
+*.mp4
+*.mkv
